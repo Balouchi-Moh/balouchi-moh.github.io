@@ -1,4 +1,6 @@
 blog/constraint-log.html
+blog/look-ahead.html
 blog/ppc.html
 en/blog/constraint-log.html
+en/blog/look-ahead.html
 en/blog/ppc.html

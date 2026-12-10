@@ -2,6 +2,20 @@
   "_readme": "این فایل خودکار از content/posts ساخته می‌شود؛ دستی ویرایش نکن. مقاله‌های قدیمی (HTML دستی) در data/posts-legacy.json هستند. برای مقاله جدید فقط فایل‌های .fa.md و .en.md را در content/posts بساز.",
   "posts": [
     {
+      "id": "look-ahead",
+      "status": "published",
+      "date": "2026-12-09",
+      "icon": "lean",
+      "tag_fa": "LAST PLANNER SYSTEM",
+      "tag_en": "LAST PLANNER SYSTEM",
+      "title_fa": "برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد",
+      "title_en": "The Look-Ahead Plan: Where a Schedule Meets Real Constraints",
+      "excerpt_fa": "برنامه‌ی نگاه‌به‌جلو چیست، چه چیزی را غربال می‌کند و چطور کاری را که آماده نیست از برنامه‌ی هفتگی بیرون نگه می‌دارد.",
+      "excerpt_en": "What a look-ahead plan is, what it screens for, and how it keeps work that is not ready out of the weekly plan.",
+      "link_fa": "blog/look-ahead.html",
+      "link_en": "en/blog/look-ahead.html"
+    },
+    {
       "id": "ppc",
       "status": "published",
       "date": "2026-11-27",

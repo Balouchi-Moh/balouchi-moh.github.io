@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد | محمد بلوچی</title>
+<meta name="description" content="برنامه‌ی نگاه‌به‌جلو چیست، چه چیزی را غربال می‌کند و چطور کاری را که آماده نیست از برنامه‌ی هفتگی بیرون نگه می‌دارد.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://lean-construction.ir/blog/look-ahead.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="alternate" hreflang="en" href="https://lean-construction.ir/en/blog/look-ahead.html" />
+<link rel="alternate" hreflang="fa" href="https://lean-construction.ir/blog/look-ahead.html" />
+<link rel="alternate" hreflang="x-default" href="https://lean-construction.ir/en/blog/look-ahead.html" />
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Mohammad Balouchi — Lean Construction">
+<meta property="og:title" content="برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد | محمد بلوچی">
+<meta property="og:description" content="برنامه‌ی نگاه‌به‌جلو چیست، چه چیزی را غربال می‌کند و چطور کاری را که آماده نیست از برنامه‌ی هفتگی بیرون نگه می‌دارد.">
+<meta property="og:url" content="https://lean-construction.ir/blog/look-ahead.html">
+<meta property="og:image" content="https://lean-construction.ir/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fa_IR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد | محمد بلوچی">
+<meta name="twitter:description" content="برنامه‌ی نگاه‌به‌جلو چیست، چه چیزی را غربال می‌کند و چطور کاری را که آماده نیست از برنامه‌ی هفتگی بیرون نگه می‌دارد.">
+<meta name="twitter:image" content="https://lean-construction.ir/images/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد | محمد بلوچی", "description": "برنامه‌ی نگاه‌به‌جلو چیست، چه چیزی را غربال می‌کند و چطور کاری را که آماده نیست از برنامه‌ی هفتگی بیرون نگه می‌دارد.", "inLanguage": "fa", "datePublished": "2026-12-09", "image": "https://lean-construction.ir/images/og-image.jpg", "mainEntityOfPage": "https://lean-construction.ir/blog/look-ahead.html", "author": {"@type": "Person", "name": "Dr. Mohammad Balouchi", "url": "https://lean-construction.ir/", "sameAs": ["https://www.linkedin.com/in/mohammad-balouchi"]}}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="/fa/index.html" class="brand">
+      <span class="brand-mark">MB</span>
+      <span class="brand-text"><b>محمد بلوچی</b><span>CONSTRUCTION MGMT.</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="باز کردن منو">☰</button>
+    <ul class="nav-links">
+      <li><a href="/fa/index.html">خانه</a></li>
+      <li><a href="/fa/services.html">خدمات</a></li>
+      <li><a href="/fa/resume.html">درباره من</a></li>
+      <li><a href="/fa/blog/index.html" class="active">مقالات</a></li>
+      <li><a href="/en/blog/look-ahead.html" class="lang-switch">EN</a></li>
+      <li><a href="/ar/index.html" class="lang-switch">عربي</a></li>
+      <li><a href="/fa/contact.html" class="nav-cta">تماس با من</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section style="padding:56px 0 20px;">
+  <div class="wrap article">
+    <div class="eyebrow">LAST PLANNER SYSTEM · ۵ دقیقه مطالعه</div>
+    <h1>برنامه‌ی نگاه‌به‌جلو (Look-Ahead): جایی که برنامه‌ی زمان‌بندی به محدودیت‌های واقعی می‌رسد</h1>
+    
+
+<p>برنامه‌ی اصلی می‌گوید پروژه باید به کجا برسد. برنامه‌ی کاری هفتگی می‌گوید یک گروه دوشنبه چه کاری انجام می‌دهد. میان این دو، گامی هست که تعیین می‌کند قول‌های دوشنبه شدنی هستند یا نه: <strong>برنامه‌ی نگاه‌به‌جلو (look-ahead)</strong>.</p>
+<p>در سیستم Last Planner (به اختصار LPS)، که گلن بالارد و گرگ هاول توسعه داده‌اند و مؤسسه‌ی Lean Construction Institute آن را ترویج می‌کند، این گام را راحت می‌شود نادیده گرفت و نادیده گرفتنش گران تمام می‌شود.</p>
+<h2>چرا برنامه‌ی اصلی کافی نیست</h2>
+<p>برنامه‌ی اصلی معمولاً زود، و اغلب در مرحله‌ی مناقصه، توسط کسانی تهیه می‌شود که قرار نیست کار را اجرا کنند. این برنامه نشان می‌دهد برای رسیدن به مایلستون‌ها چه چیزی باید انجام شود، ولی نشان نمی‌دهد با گروه‌ها، مصالح، اطلاعات و کار پیش‌نیازِ موجود چه چیزی می‌تواند انجام شود. ابزارهایی مثل CPM به پرسش اول پاسخ می‌دهند، نه پرسش دوم.</p>
+<p>در ساخت‌وساز ناب انتظار می‌رود برنامه‌ی اصلی تغییر کند. آن را به برنامه‌ی نگاه‌به‌جلو و سپس برنامه‌ی هفتگی می‌شکنند و کسانی که باید کار را تحویل دهند در این کار مشارکت دارند. این زنجیره از اینکه از سایت بخواهیم نمودار میله‌ای ماه‌ها قبل را دنبال کند، واقع‌بینانه‌تر است.</p>
+<h2>برنامه‌ی نگاه‌به‌جلو چیست</h2>
+<p>یک پنجره‌ی غلتان است، معمولاً شش تا هشت هفته، که از برنامه‌ی کششی اصلی استخراج می‌شود و برای کنترل جریان کار به کار می‌رود. در مرحله‌ی طراحی این پنجره می‌تواند بلندتر باشد، سه تا دوازده هفته. پنجره‌ی بلندتر مدیریتش سخت‌تر است و بیشتر در معرض اتفاق‌های پیش‌بینی‌نشده قرار می‌گیرد؛ استدلالی که در منابع مورد استفاده‌ی من به پیتر گوین نسبت داده شده است.</p>
+<p>پرسش سرکارگران ساده است: با توجه به شرایط جوی، حضور نیروها، مصالح و اتمام کار پیش‌نیاز، چه کاری را واقعاً می‌توان انجام داد؟ این برنامه چهار هدف دارد:</p>
+<ul>
+<li>شکل دادن به توالی و سرعت جریان کار</li>
+<li>انطباق جریان کار با ظرفیت</li>
+<li>ساختن فهرستی از کارهای آماده‌ی اجرا (کارهای ناتمام قابل‌انجام)</li>
+<li>تهیه‌ی برنامه‌ی دقیق برای نحوه‌ی انجام کار</li>
+</ul>
+<p><img alt="از برنامه‌ی اصلی تا برنامه‌ی هفتگی: باید، می‌توان، خواهد شد، انجام شد؛ با بازگشت دلایل تحقق نیافتن تعهدها به نگاه‌به‌جلوی بعدی" src="/images/look-ahead-figure-en.svg" /></p>
+<p><em>شکل ۱. جایگاه برنامه‌ی نگاه‌به‌جلو در LPS. طراحی از نگارنده.</em></p>
+<h2>قاعده‌ی اصلی: محدودیت‌ها را غربال کن</h2>
+<p>هیچ فعالیتی نباید در برنامه بماند، مگر برنامه‌ریزان مطمئن شده باشند هیچ محدودیت بازی مانعش نیست. هر هفته تیم موارد پیش‌رو را مرور می‌کند. اگر نشانه‌ای از کار مقدماتی ناقص، نیروی کار یا مصالح ناکافی، یا درخواست اطلاعات (RFI) بی‌پاسخ دیده شود، آن وظیفه معیوب حساب می‌شود و از برنامه‌ی هفتگی بیرون می‌ماند.</p>
+<p>محدودیت در اینجا مانعی است که خارج از کنترل آخرین برنامه‌ریز است؛ یعنی کس دیگری باید اقدام کند: مدیر پروژه، طراح، تأمین‌کننده یا برنامه‌ریز. برای همین هر محدودیت به مسئول و موعد نیاز دارد، همان‌طور که در <a href="/blog/constraint-log.html">مقاله‌ی لاگ محدودیت‌ها</a> آمده است. فیلدهای مفید برای ثبت یک محدودیت: تاریخ ثبت، درخواست‌کننده، طرف مسئول، شرح محدودیت، وظایف تحت‌تأثیر، تاریخ لازم برای رفع (بر اساس نگاه‌به‌جلو)، تاریخ تعهد، اثر هزینه‌ای، کار پیش‌نیاز و منابعی که در دسترس نیستند.</p>
+<h2>از نگاه‌به‌جلو تا تعهد هفتگی</h2>
+<p>مواردی که وارد برنامه‌ی هفتگی می‌شوند باید «سالم» باشند. چهار معیار کمک می‌کند:</p>
+<ol>
+<li><strong>تعریف:</strong> محدوده و کامل بودن کار روشن است.</li>
+<li><strong>صحت:</strong> پیش‌نیازها شناسایی و محدودیت‌ها برطرف شده‌اند.</li>
+<li><strong>توالی:</strong> ترتیب کارها از نظر قابلیت ساخت بهترین است.</li>
+<li><strong>حجم:</strong> بار کاری با ظرفیت گروه می‌خواند.</li>
+</ol>
+<p>وظایف بدون محدودیتی که هنوز زمان‌بندی نشده‌اند در «کارهای ناتمام قابل‌انجام» می‌مانند. این فهرست یک بافر است: اگر چیزی مانع یکی از کارهای برنامه‌ی هفتگی شود، گروه‌ها کار مفید دارند. در منابع یک قاعده‌ی سرانگشتی هم هست: گروه‌ها را حداکثر حدود ۷۵ درصد ظرفیت‌شان برنامه‌ریزی کن تا قابلیت اطمینان حفظ شود.</p>
+<p>بعد حلقه بسته می‌شود. <a href="/blog/ppc.html">PPC و دلایلش</a> نشان می‌دهد تعهدها محقق شدند یا نه و چرا، و همین دلایل به نگاه‌به‌جلوی بعدی برمی‌گردد.</p>
+<h2>خطاهای رایج</h2>
+<p>این‌ها برداشت من از مطالب بالاست، نه ادعایی درباره‌ی میزان رواج آن‌ها.</p>
+<ul>
+<li><strong>کپی کردن شش هفته‌ی آینده‌ی برنامه‌ی اصلی در یک برگه‌ی جدید.</strong> نگاه‌به‌جلو یک نمای فیلترشده نیست؛ یک مرحله‌ی غربال است.</li>
+<li><strong>ثبت محدودیت بدون مسئول و موعد.</strong> نوشتن مشکل با رفع آن یکی نیست.</li>
+<li><strong>برخورد با PPC مثل یک نمره.</strong> اگر دلایل تحقق نیافتن تعهدها برنگردد، همان محدودیت ماه بعد دوباره پیدا می‌شود.</li>
+<li><strong>برنامه‌ریزی گروه‌ها روی ۱۰۰ درصد.</strong> وقتی نه فهرست آماده‌ای هست و نه بافری، یک کار مسدود کل گروه را متوقف می‌کند.</li>
+</ul>
+<h2>از این هفته چطور شروع کنیم</h2>
+<ol>
+<li>فعالیت‌های برنامه‌ریزی‌شده‌ی شش هفته‌ی آینده را بردار.</li>
+<li>برای هرکدام بپرس: آیا به‌اندازه‌ای کوچک و روشن است که یک سرکارگر بتواند آن را مدیریت کند؟</li>
+<li>کار پیش‌نیاز، اطلاعات طراحی و RFIها را چک کن، بعد نیرو، تجهیزات، فضا و مصالح.</li>
+<li>هر محدودیت باز را با مسئول و موعد ثبت کن. فعالیت‌های آزاد وارد فهرست کارهای آماده می‌شوند و بقیه از برنامه‌ی هفتگی بیرون می‌مانند.</li>
+</ol>
+<p>یک صفحه‌گسترده (spreadsheet) کافی است. برنامه‌ریزی یک گفتگوست، نه فقط یک سند نوشته‌شده، و جلسه‌ی نگاه‌به‌جلو جایی است که این گفتگو شکل می‌گیرد.</p>
+<h2>منابع</h2>
+<ul>
+<li>قلهکی، م.، بلوچی، م. و رضایی‌فر، ا.، <em>ساخت‌وساز ناب</em>، فصل چهارم، انتشارات دانشگاه سمنان، ۱۳۹۹.</li>
+<li>Ballard, G. and Howell, G., An update on Last Planner, Proceedings of IGLC-11, 2003.</li>
+<li>Forbes, L. H. and Ahmed, S. M., <em>Modern Construction: Lean Project Delivery and Integrated Practices</em>, CRC Press, 2010.</li>
+<li>Donarumo, J. and Zandy, K., <em>The Lean Builder</em>, Lulu Publishing Services, 2019.</li>
+</ul>
+<p>این مقاله ایده‌ها را با زبان خود نگارنده بازنویسی کرده است؛ شکل از خود اوست.</p>
+
+    <div class="alt" style="margin-top:40px;border-radius:var(--radius);padding:32px;text-align:center;">
+      <h2 style="margin-top:0;font-size:19px;">می‌خواهید فرایند برنامه‌ریزی هفتگی کارگاهتان را بررسی کنیم؟</h2>
+      <p style="color:var(--ink-soft);margin:10px 0 20px;">در یک بررسی یک‌هفته‌ای، فهرست محدودیت‌ها، look-ahead و PPC شما را با رویه LPS مقایسه می‌کنم و می‌گویم اول چه چیزی را باید درست کرد.</p>
+      <a href="/fa/contact.html" class="btn btn-amber">درخواست مشاوره</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand" style="color:var(--ink-on-navy);">
+        <span class="brand-mark">MB</span>
+        <span class="brand-text"><b>محمد بلوچی</b><span>مشاور مدیریت ساخت</span></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/fa/index.html">خانه</a></li>
+        <li><a href="/fa/services.html">خدمات</a></li>
+        <li><a href="/fa/resume.html">رزومه</a></li>
+        <li><a href="/fa/blog/index.html">مقالات</a></li>
+        <li><a href="/fa/contact.html">تماس</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© ۲۰۲۶ Mohammad Balouchi — تمامی حقوق محفوظ است</span>
+      <span>info@lean-construction.ir · +98 912 820 0682</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
