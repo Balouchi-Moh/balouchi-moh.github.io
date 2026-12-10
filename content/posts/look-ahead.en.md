@@ -37,7 +37,7 @@ The foremen’s question is simple: given weather, labor availability, materials
 
 No activity should stay on the plan unless the planners have made sure that no outstanding constraint blocks it. Each week the team reviews the upcoming items. If there is evidence of incomplete prerequisite work, insufficient labor or materials, or an unanswered request for information (RFI), the task is treated as defective and is kept out of the weekly plan.
 
-A constraint, in this sense, is an obstacle outside the last planner’s own control. Someone else has to act: the project manager, the designer, a supplier or the planner. That is why every constraint needs an owner and a date, as described in the [constraint log article](/content/posts/constraint-log.en.md). Useful fields for a constraint record are: date logged, requester, responsible party, description, affected tasks, the date it must be cleared (based on the look-ahead), commitment date, cost impact, prerequisite work and unavailable resources.
+A constraint, in this sense, is an obstacle outside the last planner’s own control. Someone else has to act: the project manager, the designer, a supplier or the planner. That is why every constraint needs an owner and a date, as described in the [constraint log article](/en/blog/constraint-log.html). Useful fields for a constraint record are: date logged, requester, responsible party, description, affected tasks, the date it must be cleared (based on the look-ahead), commitment date, cost impact, prerequisite work and unavailable resources.
 
 ## From look-ahead to weekly commitments
 
@@ -50,7 +50,7 @@ Items that move into the weekly plan should be sound. Four criteria help:
 
 Tasks that are free of constraints but not yet scheduled wait in the workable backlog. This backlog is a buffer: if something blocks a task in the weekly plan, crews still have productive work. A rule of thumb from the literature is to plan crews for no more than about 75% of their capacity, so that reliability is protected.
 
-Then the loop closes. The [PPC and its reasons](/content/posts/ppc.en.md) show whether the commitments held and why not, and those reasons go back into the next look-ahead.
+Then the loop closes. The [PPC and its reasons](en/blog/ppc.html) show whether the commitments held and why not, and those reasons go back into the next look-ahead.
 
 ## Common mistakes
 
