@@ -50,7 +50,7 @@ Items that move into the weekly plan should be sound. Four criteria help:
 
 Tasks that are free of constraints but not yet scheduled wait in the workable backlog. This backlog is a buffer: if something blocks a task in the weekly plan, crews still have productive work. A rule of thumb from the literature is to plan crews for no more than about 75% of their capacity, so that reliability is protected.
 
-Then the loop closes. The [PPC and its reasons](en/blog/ppc.html) show whether the commitments held and why not, and those reasons go back into the next look-ahead.
+Then the loop closes. The [PPC and its reasons](/en/blog/ppc.html) show whether the commitments held and why not, and those reasons go back into the next look-ahead.
 
 ## Common mistakes
 
