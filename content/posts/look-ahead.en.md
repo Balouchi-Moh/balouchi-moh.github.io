@@ -72,7 +72,7 @@ A spreadsheet is enough. Planning is a conversation, not just a written document
 
 ## Sources
 
-- Ghalehaki, M., Balouchi, M. and Rezaeifar, O., *Lean Construction* (in Persian), Chapter 4, Semnan University Press, 2020.
+- Gholhaki, M., Balouchi, M. and Rezaeifar, O., *Lean Construction* (in Persian), Chapter 4, Semnan University Press, 2020.
 - Ballard, G. and Howell, G., An update on Last Planner, Proceedings of IGLC-11, 2003.
 - Forbes, L. H. and Ahmed, S. M., *Modern Construction: Lean Project Delivery and Integrated Practices*, CRC Press, 2010.
 - Donarumo, J. and Zandy, K., *The Lean Builder*, Lulu Publishing Services, 2019.
