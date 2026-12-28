@@ -57,5 +57,3 @@ How does your team build its short-term plans: from the master schedule down, or
 - Forbes, L. H. and Ahmed, S. M., *Modern Construction: Lean Project Delivery and Integrated Practices*, CRC Press, 2010.
 - Donarumo, J. and Zandy, K., *The Lean Builder*, 2019.
 - Gholhaki, M. and Balouchi, M., *Lean Construction* (in Persian), Semnan University Press.
-
-This article rewrites ideas in my own words; the figure is my own.
