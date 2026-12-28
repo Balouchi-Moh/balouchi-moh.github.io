@@ -2,7 +2,7 @@
 title: "برنامه‌ریزی کششی (Pull Planning): از نقطه‌ی عطف به عقب، همراه با کسانی که کار را انجام می‌دهند"
 slug: pull-planning
 lang: fa
-status: draft
+status: published
 date: 2026-12-25
 image: images/pull-planning-figure-en.svg
 ---
