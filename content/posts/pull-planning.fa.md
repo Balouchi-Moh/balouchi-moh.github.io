@@ -57,5 +57,3 @@ excerpt: "برنامه‌ریزی کششی چیست، یک جلسه چگونه �
 - Forbes, L. H. & Ahmed, S. M. (2010). *Modern Construction: Lean Project Delivery and Integrated Practices*. CRC Press.
 - Donarumo, J. & Zandy, K. (2019). *The Lean Builder*.
 - قلهکی، م. و بلوچی، م. *ساخت‌وساز ناب*. انتشارات دانشگاه سمنان.
-
-این مقاله ایده‌های بالا را با بیان خودم بازنویسی می‌کند؛ شکل از نگارنده است.
