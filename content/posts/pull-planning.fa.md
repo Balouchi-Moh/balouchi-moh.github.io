@@ -1,7 +1,7 @@
 ---
 slug: pull-planning
 date: 2026-12-25
-status: draft
+status: published
 icon: lean
 tag: LAST PLANNER SYSTEM
 read_time: 4
