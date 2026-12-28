@@ -1,10 +1,12 @@
 ---
-title: "Pull Planning: Plan Backward From the Milestone, With the People Who Do the Work"
 slug: pull-planning
-lang: en
-status: published
 date: 2026-12-25
-image: images/pull-planning-figure-en.svg
+status: draft
+icon: lean
+tag: LAST PLANNER SYSTEM
+read_time: 3
+title: "Pull Planning: Plan Backward From the Milestone, With the People Who Do the Work"
+excerpt: "What pull planning is, how a session runs from the milestone back to the first hand-off, and where it goes wrong."
 ---
 
 A master schedule is usually built by one person or a small office, from drawings and past experience. Then it reaches the site, and the foremen say it can't be done. Nobody lied. They were just never asked.
@@ -19,9 +21,9 @@ A simple way to see the difference: if you must reach the gate at 8:30, you coun
 
 ## How a session runs
 
-![Pull planning: three trade lanes, cards linked by hand-offs from the milestone back to the start, one constraint marker and a parking lot](images/pull-planning-figure-en.svg)
+![Pull planning: three trade lanes, cards linked by hand-offs from the milestone back to the start, one constraint marker and a parking lot](/content/posts/images/pull-planning-figure-en.svg)
 
-*Figure: A pull plan on the wall. Cards are placed from right to left; work then flows from left to right. (Own drawing.)*
+*Figure 1. A pull plan on the wall. Cards are placed from right to left; work then flows from left to right. Own drawing.*
 
 1. Fix the milestone and the contractual date.
 2. The people who will do the work (foremen and trade leads) write each activity on a card: what it is, how long it takes, and what hand-off they need before it can start. One colour per trade.
@@ -40,7 +42,7 @@ A simple way to see the difference: if you must reach the gate at 8:30, you coun
 
 ## What it connects to
 
-Pull planning is the phase-scheduling step of the Last Planner System (Ballard, 2000; Ballard & Howell, 2003). Its output feeds the look-ahead, where constraints get owners and dates, and then the weekly work plan, where PPC shows how reliable the commitments really are. I wrote about both: [the look-ahead plan](https://lean-construction.ir/en/blog/look-ahead.html) and [what PPC measures and what it doesn't](https://lean-construction.ir/en/blog/ppc.html).
+Pull planning is the phase-scheduling step of the Last Planner System (Ballard, 2000; Ballard & Howell, 2003). Its output feeds the look-ahead, where constraints get owners and dates, and then the weekly work plan, where PPC shows how reliable the commitments really are. I wrote about both: [the look-ahead plan](/en/blog/look-ahead.html) and [what PPC measures and what it doesn't](/en/blog/ppc.html).
 
 ## One thing to try
 
@@ -50,8 +52,10 @@ How does your team build its short-term plans: from the master schedule down, or
 
 ## Sources
 
-- Ballard, G. (2000). *The Last Planner System of Production Control*. PhD thesis, University of Birmingham.
-- Ballard, G. & Howell, G. (2003). An update on Last Planner. *IGLC-11*.
-- Forbes, L. H. & Ahmed, S. M. (2010). *Modern Construction: Lean Project Delivery and Integrated Practices*. CRC Press.
-- Donarumo, J. & Zandy, K. (2019). *The Lean Builder*.
-- Gholhaki, M. & Balouchi, M. *Lean Construction* (Persian book), Semnan University Press.
+- Ballard, G., *The Last Planner System of Production Control*, PhD thesis, University of Birmingham, 2000.
+- Ballard, G. and Howell, G., An update on Last Planner, Proceedings of IGLC-11, 2003.
+- Forbes, L. H. and Ahmed, S. M., *Modern Construction: Lean Project Delivery and Integrated Practices*, CRC Press, 2010.
+- Donarumo, J. and Zandy, K., *The Lean Builder*, 2019.
+- Gholhaki, M. and Balouchi, M., *Lean Construction* (in Persian), Semnan University Press.
+
+This article rewrites ideas in my own words; the figure is my own.
