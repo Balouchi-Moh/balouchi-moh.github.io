@@ -1,6 +1,8 @@
 blog/constraint-log.html
 blog/look-ahead.html
 blog/ppc.html
+blog/pull-planning.html
 en/blog/constraint-log.html
 en/blog/look-ahead.html
 en/blog/ppc.html
+en/blog/pull-planning.html

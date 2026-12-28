@@ -2,6 +2,20 @@
   "_readme": "این فایل خودکار از content/posts ساخته می‌شود؛ دستی ویرایش نکن. مقاله‌های قدیمی (HTML دستی) در data/posts-legacy.json هستند. برای مقاله جدید فقط فایل‌های .fa.md و .en.md را در content/posts بساز.",
   "posts": [
     {
+      "id": "pull-planning",
+      "status": "published",
+      "date": "2026-12-25",
+      "icon": "lean",
+      "tag_fa": "LAST PLANNER SYSTEM",
+      "tag_en": "LAST PLANNER SYSTEM",
+      "title_fa": "برنامه‌ریزی کششی (Pull Planning): از نقطه‌ی عطف به عقب، همراه با کسانی که کار را انجام می‌دهند",
+      "title_en": "Pull Planning: Plan Backward From the Milestone, With the People Who Do the Work",
+      "excerpt_fa": "برنامه‌ریزی کششی چیست، یک جلسه چگونه از نقطه‌ی عطف تا اولین تحویل‌کار اجرا می‌شود، و کجا خراب می‌شود.",
+      "excerpt_en": "What pull planning is, how a session runs from the milestone back to the first hand-off, and where it goes wrong.",
+      "link_fa": "blog/pull-planning.html",
+      "link_en": "en/blog/pull-planning.html"
+    },
+    {
       "id": "look-ahead",
       "status": "published",
       "date": "2026-12-09",
