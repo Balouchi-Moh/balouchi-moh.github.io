@@ -2,7 +2,7 @@
 title: "Pull Planning: Plan Backward From the Milestone, With the People Who Do the Work"
 slug: pull-planning
 lang: en
-status: draft
+status: published
 date: 2026-12-25
 image: images/pull-planning-figure-en.svg
 ---
